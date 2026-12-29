@@ -73,15 +73,17 @@ Cloud kitchen management with machine learning and demand forecasting.
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Irannakumbar&show_icons=true&theme=transparent&hide_border=true&title_color=ff6b6b&icon_color=ff6b6b" />
+<img width="49%" src="./profile/stats.svg" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Irannakumbar&layout=compact&theme=transparent&hide_border=true&title_color=ff6b6b" />
+<img width="49%" src="./profile/top-langs.svg" />
 
 </div>
+
 
 ---
 
