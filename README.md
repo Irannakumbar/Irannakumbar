@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<h2 align="center">🐍 My GitHub Contributions</h2>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Irannakumbar/Veeresh-Kumbar/output/github-snake-dark.svg" width="100%" />
+</div>
